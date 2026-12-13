@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Find local pharmacies across Nepal by city, category, opening hours, and services — UpacharGo." />
+  <meta name="theme-color" content="#059669" />
+  <title>Find Pharmacy — UpacharGo</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23059669' d='M16 2C9.925 2 5 6.925 5 13c0 7.75 11 17 11 17s11-9.25 11-17c0-6.075-4.925-11-11-11z'/%3E%3Cpath fill='%23ffffff' d='M14.2 8.5h3.6v3.2H21v3.6h-3.2v3.2h-3.6v-3.2H11v-3.6h3.2z'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="directory">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="UpacharGo Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C9.925 2 5 6.925 5 13C5 20.75 16 30 16 30C16 30 27 20.75 27 13C27 6.925 22.075 2 16 2Z" fill="currentColor" />
+            <path d="M14.25 8.5H17.75V11.75H21V15.25H17.75V18.5H14.25V15.25H11V11.75H14.25V8.5Z" fill="#FFFFFF" />
+          </svg>
+        </span>
+        <span class="brand-name">UpacharGo</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="directory.html" class="nav-link active" aria-current="page">Find Pharmacy</a></li>
+          <li><a href="insights.html" class="nav-link">Insights</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="nav-favourites-btn"
+          class="btn btn-ghost nav-fav-btn"
+          aria-pressed="false"
+          aria-label="Filter by saved favourite pharmacies"
+        >
+          <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="nav-fav-label">Favourites</span>
+          <span class="badge-count" id="nav-fav-count" aria-live="polite">0</span>
+        </button>
+
+        <a href="add.html" class="btn btn-primary btn-sm nav-add-btn">
+          <svg class="icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19" />
+            <line x1="5" y1="12" x2="19" y2="12" />
+          </svg>
+          <span>Add Pharmacy</span>
+        </a>
+
+        <button
+          type="button"
+          id="theme-toggle-btn"
+          class="btn btn-icon"
+          aria-pressed="false"
+          aria-label="Switch to dark mode"
+          title="Toggle dark mode"
+        >
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="btn btn-icon mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Open menu"
+        >
+          <svg class="icon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-section" aria-labelledby="directory-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h1 id="directory-heading" class="page-title">Find Pharmacy</h1>
+            <p class="section-subtitle">Search and filter local pharmacies across Nepal.</p>
+          </div>
+          <div class="section-header-actions">
+            <button type="button" id="share-url-btn" class="btn btn-secondary btn-sm">Share View</button>
+            <button type="button" id="reset-filters-btn" class="btn btn-ghost btn-sm">Reset</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="region" aria-label="Search and filter controls">
+          <div class="filter-grid">
+            <div class="form-field">
+              <label for="filter-search" class="sr-only">Search</label>
+              <input
+                type="search"
+                id="filter-search"
+                class="input-control"
+                placeholder="Search name, area, service..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="filter-category" class="sr-only">Category</label>
+              <select id="filter-category" class="input-control" aria-label="Filter by category">
+                <option value="all">All Categories</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="filter-location" class="sr-only">City</label>
+              <select id="filter-location" class="input-control" aria-label="Filter by city">
+                <option value="all">All Cities</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="filter-sort" class="sr-only">Sort</label>
+              <select id="filter-sort" class="input-control" aria-label="Sort pharmacies">
+                <option value="default">Sort: Default</option>
+                <option value="duration-desc">Hours: High to Low</option>
+                <option value="duration-asc">Hours: Low to High</option>
+                <option value="name-asc">Name: A &ndash; Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-meta-row">
+            <div class="filter-toggles">
+              <label class="toggle-pill">
+                <input type="checkbox" id="toggle-favourites" />
+                <span>Favourites</span>
+              </label>
+              <label class="toggle-pill">
+                <input type="checkbox" id="toggle-24h" />
+                <span>24-Hour</span>
+              </label>
+              <label class="toggle-pill">
+                <input type="checkbox" id="toggle-saturday" />
+                <span>Saturday</span>
+              </label>
+            </div>
+            <p id="results-count" class="results-count" aria-live="polite">Loading...</p>
+          </div>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loading-state" class="state-grid" aria-busy="true" aria-label="Loading pharmacies">
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+        </div>
+
+        <!-- Error State -->
+        <div id="error-state" class="state-box hidden" role="alert">
+          <h2 class="state-title">Could not load pharmacies</h2>
+          <p class="state-message" id="error-message">
+            Failed to load <code>data.json</code>. Serve over HTTP (e.g. <code>python3 -m http.server</code>) or GitHub Pages.
+          </p>
+          <button type="button" id="retry-fetch-btn" class="btn btn-primary btn-sm">Retry</button>
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="state-box hidden">
+          <h2 class="state-title" id="empty-title">No pharmacies found</h2>
+          <p class="state-message" id="empty-message">Try a different search or clear your filters.</p>
+          <button type="button" id="empty-reset-btn" class="btn btn-secondary btn-sm">Clear Filters</button>
+        </div>
+
+        <!-- Pharmacy Cards -->
+        <div id="pharmacy-grid" class="pharmacy-grid" aria-label="Pharmacy directory"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="index.html" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2C9.925 2 5 6.925 5 13C5 20.75 16 30 16 30C16 30 27 20.75 27 13C27 6.925 22.075 2 16 2Z" fill="currentColor" />
+              <path d="M14.25 8.5H17.75V11.75H21V15.25H17.75V18.5H14.25V15.25H11V11.75H14.25V8.5Z" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <span class="brand-name">UpacharGo</span>
+        </a>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <span class="footer-tagline">Healthcare, closer to you.</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="directory.html">Find Pharmacy</a>
+        <a href="insights.html">Insights</a>
+        <a href="add.html">Add Pharmacy</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year">2026</span> UpacharGo &middot; UN SDG 3 &middot; Pure HTML, CSS &amp; Vanilla JS</p>
+      <a href="#top" class="back-to-top">Top &uarr;</a>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
