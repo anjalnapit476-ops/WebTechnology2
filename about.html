@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About UpacharGo — Local pharmacy discovery for Nepal supporting UN SDG 3: Good Health and Well-being." />
+  <meta name="theme-color" content="#059669" />
+  <title>About — UpacharGo</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23059669' d='M16 2C9.925 2 5 6.925 5 13c0 7.75 11 17 11 17s11-9.25 11-17c0-6.075-4.925-11-11-11z'/%3E%3Cpath fill='%23ffffff' d='M14.2 8.5h3.6v3.2H21v3.6h-3.2v3.2h-3.6v-3.2H11v-3.6h3.2z'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="about">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="UpacharGo Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C9.925 2 5 6.925 5 13C5 20.75 16 30 16 30C16 30 27 20.75 27 13C27 6.925 22.075 2 16 2Z" fill="currentColor" />
+            <path d="M14.25 8.5H17.75V11.75H21V15.25H17.75V18.5H14.25V15.25H11V11.75H14.25V8.5Z" fill="#FFFFFF" />
+          </svg>
+        </span>
+        <span class="brand-name">UpacharGo</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="directory.html" class="nav-link">Find Pharmacy</a></li>
+          <li><a href="insights.html" class="nav-link">Insights</a></li>
+          <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="directory.html?fav=1"
+          id="nav-favourites-btn"
+          class="btn btn-ghost nav-fav-btn"
+          aria-label="View saved favourite pharmacies"
+        >
+          <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="nav-fav-label">Favourites</span>
+          <span class="badge-count" id="nav-fav-count" aria-live="polite">0</span>
+        </a>
+
+        <a href="add.html" class="btn btn-primary btn-sm nav-add-btn">
+          <svg class="icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19" />
+            <line x1="5" y1="12" x2="19" y2="12" />
+          </svg>
+          <span>Add Pharmacy</span>
+        </a>
+
+        <button
+          type="button"
+          id="theme-toggle-btn"
+          class="btn btn-icon"
+          aria-pressed="false"
+          aria-label="Switch to dark mode"
+          title="Toggle dark mode"
+        >
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="btn btn-icon mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Open menu"
+        >
+          <svg class="icon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header-stack about-hero">
+          <span class="sdg-pill">UN SDG 3 &middot; Good Health &amp; Well-being</span>
+          <h1 id="about-heading" class="page-title">About UpacharGo</h1>
+          <p class="section-subtitle about-lead">
+            Healthcare, closer to you. A lightweight local pharmacy discovery platform built for communities across Nepal.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card-clean">
+            <h2 class="about-title">The Problem</h2>
+            <p class="about-text">
+              Finding an open pharmacy in Nepal late at night or on Saturdays often means guessing. Scattered or outdated listings delay urgent access to essential medicines.
+            </p>
+          </article>
+
+          <article class="about-card-clean">
+            <h2 class="about-title">Project Objectives</h2>
+            <p class="about-text">
+              Provide a fast, zero-dependency web directory with clear opening hours, instant search and filters, shareable links, saved favourites, and local community entries.
+            </p>
+          </article>
+
+          <article class="about-card-clean">
+            <h2 class="about-title">Contribution to SDG 3</h2>
+            <p class="about-text">
+              Aligned with <strong>UN SDG 3 (Target 3.8)</strong>—supporting timely access to safe, quality, and affordable essential medicines closer to home.
+            </p>
+          </article>
+        </div>
+
+        <div class="about-cta-row">
+          <a href="directory.html" class="btn btn-primary">Explore Directory</a>
+          <a href="add.html" class="btn btn-secondary">Add a Local Pharmacy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="index.html" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2C9.925 2 5 6.925 5 13C5 20.75 16 30 16 30C16 30 27 20.75 27 13C27 6.925 22.075 2 16 2Z" fill="currentColor" />
+              <path d="M14.25 8.5H17.75V11.75H21V15.25H17.75V18.5H14.25V15.25H11V11.75H14.25V8.5Z" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <span class="brand-name">UpacharGo</span>
+        </a>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <span class="footer-tagline">Healthcare, closer to you.</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="directory.html">Find Pharmacy</a>
+        <a href="insights.html">Insights</a>
+        <a href="add.html">Add Pharmacy</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year">2026</span> UpacharGo &middot; UN SDG 3 &middot; Pure HTML, CSS &amp; Vanilla JS</p>
+      <a href="#top" class="back-to-top">Top &uarr;</a>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
